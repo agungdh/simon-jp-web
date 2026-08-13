@@ -1,0 +1,2 @@
+- Ignores IDE/editor config directories (e.g., `.idea`) in git repositories. Confidence: 0.8
+- Communicates in terse, shorthand command fragments (e.g., "init git.. ignore idea. commit"). Confidence: 0.6
