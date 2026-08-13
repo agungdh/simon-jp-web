@@ -15,6 +15,9 @@ Thumbs.db
 # IDE
 .idea
 
+# Command Code
+.commandcode
+
 # Env
 .env
 .env.*
