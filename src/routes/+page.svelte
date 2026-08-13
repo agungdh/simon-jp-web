@@ -1,5 +1,1 @@
-<script lang="ts">
-	import { redirect } from "@sveltejs/kit";
-
-	redirect(302, "/dashboard");
-</script>
+<h1>SIMON-JP</h1>
